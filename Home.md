@@ -6,10 +6,10 @@
 
 
 **1.Project Overview**
-* [1.1 High Concept(Edited)](https://github.com/YasinSHV/QT_GIT/wiki#11-high-concept)
-* [1.2 Core Gameplay(Edited)](https://github.com/YasinSHV/QT_GIT/wiki#12-core-gameplay)
-* [1.3 Genre(Edited)](https://github.com/YasinSHV/QT_GIT/wiki#13-genre) 
-* [1.4 Team Members /Jobs(Edited)](https://github.com/YasinSHV/QT_GIT/wiki#14-team-members-jobs)
+* [1.1 High Concept(Edited)](https://github.com/fatemehzarebahari/your_enemy_is_your_friend/wiki#11-high-concept)
+* [1.2 Core Gameplay(Edited)](https://github.com/fatemehzarebahari/your_enemy_is_your_friend/wiki#12-core-gameplay)
+* [1.3 Genre(Edited)](https://github.com/fatemehzarebahari/your_enemy_is_your_friend/wiki#13-genre) 
+* [1.4 Team Members /Jobs(Edited)](https://github.com/fatemehzarebahari/your_enemy_is_your_friend/wiki#14-team-members-jobs)
 
 **2.Game Overview**
 * [2.1 Overview](https://github.com/fatemehzarebahari/your_enemy_is_your_friend/wiki#21-overview)
