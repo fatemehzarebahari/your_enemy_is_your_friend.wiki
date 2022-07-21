@@ -49,3 +49,9 @@
 # 1.3 Genre
 # 1.4 Team Members /Jobs
 ***
+# 2.1 Overview
+# 2.2 Story
+# 2.3 Environment & music and sound
+# 2.4 color scheme
+# 2.5 Level Overview
+# 2.6 Characters
