@@ -64,9 +64,18 @@
 ### 2.1 Overview
 ### 2.2 Story
 ### 2.3 Environment & music and sound
+* Pixel Art 
+* **Packages**
+* (https://cainos.itch.io/pixel-art-top-down-basic)
 ### 2.4 color scheme
 ### 2.5 Level Overview
 ### 2.6 Characters
+* **Packages**
+* [Main Char](https://immunitys.itch.io/pixel-top-down-character)
+* Enemies:
+* (https://penusbmic.itch.io/sci-fi-character-pack-10)
+* (https://penusbmic.itch.io/sci-fi-character-pack-12)
+* (https://penusbmic.itch.io/sci-fi-character-pack-9)
 ***
 ## Gameplay
 ### 3.1 Combat
