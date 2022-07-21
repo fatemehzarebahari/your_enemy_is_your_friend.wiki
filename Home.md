@@ -63,6 +63,7 @@
 ### 3.3 Scoring System
 ### 3.4 Special Effects
 ***
+## Menu Layout
 ### 4.1 Game Title
 ### 4.2 Menu Screen
 ### 4.3 Instruction
