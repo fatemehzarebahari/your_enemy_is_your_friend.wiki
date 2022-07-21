@@ -26,14 +26,14 @@
 * [3.4 Special Effects](https://github.com/fatemehzarebahari/your_enemy_is_your_friend/wiki#34-special-effects)
 
 **4.Menu Layout**
-* 4.1 Game Title
-* 4.2 Menu Screen
-* 4.3 Instruction
-* 4.4 Credits Screen
-* 4.5 GameOver Screen
-* 4.6 GameWining Screen
-* 4.7 HighScore Layout 
-* 4.8 Level Selection Screen
+* [4.1 Game Title](https://github.com/fatemehzarebahari/your_enemy_is_your_friend/wiki#41-game-title)
+* [4.2 Menu Screen](https://github.com/fatemehzarebahari/your_enemy_is_your_friend/wiki#42-menu-screen)
+* [4.3 Instruction](https://github.com/fatemehzarebahari/your_enemy_is_your_friend/wiki#43-instruction)
+* [4.4 Credits Screen](https://github.com/fatemehzarebahari/your_enemy_is_your_friend/wiki#44-credits-screen)
+* [4.5 GameOver Screen](https://github.com/fatemehzarebahari/your_enemy_is_your_friend/wiki#45-gameover-screen)
+* [4.6 GameWining Screen](https://github.com/fatemehzarebahari/your_enemy_is_your_friend/wiki#46-gamewining-screen)
+* [4.7 HighScore Layout](https://github.com/fatemehzarebahari/your_enemy_is_your_friend/wiki#47-highscore-layout) 
+* [4.8 Level Selection Screen](https://github.com/fatemehzarebahari/your_enemy_is_your_friend/wiki#48-level-selection-screen)
 
 **5.GameLayout**
 * 5.1 Camera Setup
