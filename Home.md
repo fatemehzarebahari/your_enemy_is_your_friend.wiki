@@ -57,3 +57,9 @@
 ### 2.5 Level Overview
 ### 2.6 Characters
 ***
+## Gameplay
+### 3.1 Combat
+### 3.2 Abilities
+### 3.3 Scoring System
+### 3.4 Special Effects
+***
