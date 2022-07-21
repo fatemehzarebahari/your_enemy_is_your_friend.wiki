@@ -72,3 +72,9 @@
 ### 4.6 GameWining Screen
 ### 4.7 HighScore Layout 
 ### 4.8 Level Selection Screen
+***
+## Game Layout
+### 5.1 Camera Setup
+### 5.2 Game Controls
+### 5.3 GameMode(s)
+### 5.4 Session Time
