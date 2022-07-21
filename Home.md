@@ -36,10 +36,10 @@
 * [4.8 Level Selection Screen](https://github.com/fatemehzarebahari/your_enemy_is_your_friend/wiki#48-level-selection-screen)
 
 **5.GameLayout**
-* 5.1 Camera Setup
-* 5.2 Game Controls
-* 5.3 GameMode(s)
-* 5.4 Session Time
+* [5.1 Camera Setup](https://github.com/fatemehzarebahari/your_enemy_is_your_friend/wiki#51-camera-setup)
+* [5.2 Game Controls](https://github.com/fatemehzarebahari/your_enemy_is_your_friend/wiki#52-game-controls)
+* [5.3 GameMode(s)](https://github.com/fatemehzarebahari/your_enemy_is_your_friend/wiki#53-gamemodes)
+* [5.4 Session Time](https://github.com/fatemehzarebahari/your_enemy_is_your_friend/wiki#54-session-time)
 
 ***
 
