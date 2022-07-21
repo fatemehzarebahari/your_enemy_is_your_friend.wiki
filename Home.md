@@ -20,10 +20,10 @@
 * [2.6 Characters](https://github.com/fatemehzarebahari/your_enemy_is_your_friend/wiki#26-characters)
 
 **3.Gameplay**
-[* 3.1 Combat](https://github.com/fatemehzarebahari/your_enemy_is_your_friend/wiki#31-combat)
-[* 3.2 Abilities](https://github.com/fatemehzarebahari/your_enemy_is_your_friend/wiki#32-abilities)
-[* 3.3 Scoring System](https://github.com/fatemehzarebahari/your_enemy_is_your_friend/wiki#33-scoring-system)
-[* 3.4 Special Effects](https://github.com/fatemehzarebahari/your_enemy_is_your_friend/wiki#34-special-effects)
+* [3.1 Combat](https://github.com/fatemehzarebahari/your_enemy_is_your_friend/wiki#31-combat)
+* [3.2 Abilities](https://github.com/fatemehzarebahari/your_enemy_is_your_friend/wiki#32-abilities)
+* [3.3 Scoring System](https://github.com/fatemehzarebahari/your_enemy_is_your_friend/wiki#33-scoring-system)
+* [3.4 Special Effects](https://github.com/fatemehzarebahari/your_enemy_is_your_friend/wiki#34-special-effects)
 
 **4.Menu Layout**
 * 4.1 Game Title
