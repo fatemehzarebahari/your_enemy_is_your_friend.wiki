@@ -72,7 +72,7 @@
 ### 2.6 Characters
 * **Packages**
 * [Main Char](https://immunitys.itch.io/pixel-top-down-character)
-* Enemies:
+* **Enemies**:
 * (https://penusbmic.itch.io/sci-fi-character-pack-10)
 * (https://penusbmic.itch.io/sci-fi-character-pack-12)
 * (https://penusbmic.itch.io/sci-fi-character-pack-9)
