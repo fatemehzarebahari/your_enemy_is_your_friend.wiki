@@ -45,8 +45,11 @@
 
 ## Project Overview
 ### 1.1 High Concept
+* If Enemies hit each other they become their main target
 ### 1.2 Core Gameplay
+* Doge
 ### 1.3 Genre
+* level-based /top-down/ story : brief BackStory
 ### 1.4 Team Members /Jobs
 ***
 ## Game Overview
