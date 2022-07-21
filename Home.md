@@ -14,10 +14,10 @@
 **2.Game Overview**
 * [2.1 Overview](https://github.com/fatemehzarebahari/your_enemy_is_your_friend/wiki#21-overview)
 * [2.2 Story](https://github.com/fatemehzarebahari/your_enemy_is_your_friend/wiki#22-story)
-* [2.3 Environment & music and sound](https://github.com/fatemehzarebahari/your_enemy_is_your_friend/wiki#23-environment--music-and-sound)
+* [2.3 Environment & music and sound (Edited)](https://github.com/fatemehzarebahari/your_enemy_is_your_friend/wiki#23-environment--music-and-sound)
 * [2.4 color scheme](https://github.com/fatemehzarebahari/your_enemy_is_your_friend/wiki#24-color-scheme)
 * [2.5 Level Overview](https://github.com/fatemehzarebahari/your_enemy_is_your_friend/wiki#25-level-overview)
-* [2.6 Characters](https://github.com/fatemehzarebahari/your_enemy_is_your_friend/wiki#26-characters)
+* [2.6 Characters (Edited)](https://github.com/fatemehzarebahari/your_enemy_is_your_friend/wiki#26-characters)
 
 **3.Gameplay**
 * [3.1 Combat](https://github.com/fatemehzarebahari/your_enemy_is_your_friend/wiki#31-combat)
