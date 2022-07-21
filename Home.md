@@ -44,10 +44,10 @@
 ***
 
 
-# 1.1 High Concept
-# 1.2 Core Gameplay
-# 1.3 Genre
-# 1.4 Team Members /Jobs
+## 1.1 High Concept
+## 1.2 Core Gameplay
+## 1.3 Genre
+## 1.4 Team Members /Jobs
 ***
 # 2.1 Overview
 # 2.2 Story
